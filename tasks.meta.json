@@ -1,0 +1,264 @@
+{
+  "pbtResults": {},
+  "executionHistory": {
+    "1. Buat struktur proyek dan fondasi HTML/CSS": [
+      {
+        "executionId": "d14754a2-8220-4839-a1f0-980a642c035f",
+        "chatSessionId": "sess_187d63e8-8938-450f-9c84-4409200e315d",
+        "timestamp": 1786693604713
+      },
+      {
+        "executionId": "d14754a2-8220-4839-a1f0-980a642c035f",
+        "chatSessionId": "sess_187d63e8-8938-450f-9c84-4409200e315d",
+        "timestamp": 1786693621615
+      },
+      {
+        "executionId": "d14754a2-8220-4839-a1f0-980a642c035f",
+        "chatSessionId": "sess_187d63e8-8938-450f-9c84-4409200e315d",
+        "timestamp": 1786694599973
+      }
+    ],
+    "2.1 Implementasi `formatTime(date)`, `formatDate(date)`, `getGreeting(hour, name)`": [
+      {
+        "executionId": "d14754a2-8220-4839-a1f0-980a642c035f",
+        "chatSessionId": "sess_187d63e8-8938-450f-9c84-4409200e315d",
+        "timestamp": 1786693604928
+      },
+      {
+        "executionId": "d14754a2-8220-4839-a1f0-980a642c035f",
+        "chatSessionId": "sess_187d63e8-8938-450f-9c84-4409200e315d",
+        "timestamp": 1786693622637
+      },
+      {
+        "executionId": "d14754a2-8220-4839-a1f0-980a642c035f",
+        "chatSessionId": "sess_187d63e8-8938-450f-9c84-4409200e315d",
+        "timestamp": 1786694601029
+      }
+    ],
+    "2.3 Implementasi `generateId()`, `normalizeUrl(url)`, `isValidUrl(url)`, `isDuplicateTask(text, tasks)`": [
+      {
+        "executionId": "d14754a2-8220-4839-a1f0-980a642c035f",
+        "chatSessionId": "sess_187d63e8-8938-450f-9c84-4409200e315d",
+        "timestamp": 1786693604985
+      },
+      {
+        "executionId": "d14754a2-8220-4839-a1f0-980a642c035f",
+        "chatSessionId": "sess_187d63e8-8938-450f-9c84-4409200e315d",
+        "timestamp": 1786693623705
+      },
+      {
+        "executionId": "d14754a2-8220-4839-a1f0-980a642c035f",
+        "chatSessionId": "sess_187d63e8-8938-450f-9c84-4409200e315d",
+        "timestamp": 1786694602230
+      }
+    ],
+    "3. Checkpoint — Pastikan semua unit dan property test untuk pure functions lulus": [
+      {
+        "executionId": "d14754a2-8220-4839-a1f0-980a642c035f",
+        "chatSessionId": "sess_187d63e8-8938-450f-9c84-4409200e315d",
+        "timestamp": 1786693605032
+      },
+      {
+        "executionId": "d14754a2-8220-4839-a1f0-980a642c035f",
+        "chatSessionId": "sess_187d63e8-8938-450f-9c84-4409200e315d",
+        "timestamp": 1786694796229
+      },
+      {
+        "executionId": "d14754a2-8220-4839-a1f0-980a642c035f",
+        "chatSessionId": "sess_187d63e8-8938-450f-9c84-4409200e315d",
+        "timestamp": 1786694878708
+      }
+    ],
+    "4.1 Implementasi `updateClock()` dan integrasi ke `initApp()`": [
+      {
+        "executionId": "d14754a2-8220-4839-a1f0-980a642c035f",
+        "chatSessionId": "sess_187d63e8-8938-450f-9c84-4409200e315d",
+        "timestamp": 1786693605089
+      },
+      {
+        "executionId": "d14754a2-8220-4839-a1f0-980a642c035f",
+        "chatSessionId": "sess_187d63e8-8938-450f-9c84-4409200e315d",
+        "timestamp": 1786694615920
+      },
+      {
+        "executionId": "d14754a2-8220-4839-a1f0-980a642c035f",
+        "chatSessionId": "sess_187d63e8-8938-450f-9c84-4409200e315d",
+        "timestamp": 1786694742601
+      }
+    ],
+    "5.1 Implementasi `loadUserSettings()`, `saveUsername(name)`, dan UI pengaturan nama": [
+      {
+        "executionId": "d14754a2-8220-4839-a1f0-980a642c035f",
+        "chatSessionId": "sess_187d63e8-8938-450f-9c84-4409200e315d",
+        "timestamp": 1786693605132
+      },
+      {
+        "executionId": "d14754a2-8220-4839-a1f0-980a642c035f",
+        "chatSessionId": "sess_187d63e8-8938-450f-9c84-4409200e315d",
+        "timestamp": 1786694885533
+      },
+      {
+        "executionId": "d14754a2-8220-4839-a1f0-980a642c035f",
+        "chatSessionId": "sess_187d63e8-8938-450f-9c84-4409200e315d",
+        "timestamp": 1786694953357
+      }
+    ],
+    "6.1 Implementasi `setTheme(theme)` dan toggle button": [
+      {
+        "executionId": "d14754a2-8220-4839-a1f0-980a642c035f",
+        "chatSessionId": "sess_187d63e8-8938-450f-9c84-4409200e315d",
+        "timestamp": 1786693605172
+      },
+      {
+        "executionId": "d14754a2-8220-4839-a1f0-980a642c035f",
+        "chatSessionId": "sess_187d63e8-8938-450f-9c84-4409200e315d",
+        "timestamp": 1786694886753
+      },
+      {
+        "executionId": "d14754a2-8220-4839-a1f0-980a642c035f",
+        "chatSessionId": "sess_187d63e8-8938-450f-9c84-4409200e315d",
+        "timestamp": 1786694954505
+      }
+    ],
+    "7.1 Implementasi `startTimer()`, `stopTimer()`, `resetTimer()`": [
+      {
+        "executionId": "d14754a2-8220-4839-a1f0-980a642c035f",
+        "chatSessionId": "sess_187d63e8-8938-450f-9c84-4409200e315d",
+        "timestamp": 1786693605222
+      },
+      {
+        "executionId": "d14754a2-8220-4839-a1f0-980a642c035f",
+        "chatSessionId": "sess_187d63e8-8938-450f-9c84-4409200e315d",
+        "timestamp": 1786694887523
+      },
+      {
+        "executionId": "d14754a2-8220-4839-a1f0-980a642c035f",
+        "chatSessionId": "sess_187d63e8-8938-450f-9c84-4409200e315d",
+        "timestamp": 1786694955261
+      }
+    ],
+    "8.1 Implementasi `handleAddTask(text)` dan `renderTasks()`": [
+      {
+        "executionId": "d14754a2-8220-4839-a1f0-980a642c035f",
+        "chatSessionId": "sess_187d63e8-8938-450f-9c84-4409200e315d",
+        "timestamp": 1786693605279
+      },
+      {
+        "executionId": "d14754a2-8220-4839-a1f0-980a642c035f",
+        "chatSessionId": "sess_187d63e8-8938-450f-9c84-4409200e315d",
+        "timestamp": 1786694888561
+      },
+      {
+        "executionId": "d14754a2-8220-4839-a1f0-980a642c035f",
+        "chatSessionId": "sess_187d63e8-8938-450f-9c84-4409200e315d",
+        "timestamp": 1786694956489
+      }
+    ],
+    "8.2 Implementasi `toggleTask(id)`, `editTask(id, newText)`, `deleteTask(id)`": [
+      {
+        "executionId": "d14754a2-8220-4839-a1f0-980a642c035f",
+        "chatSessionId": "sess_187d63e8-8938-450f-9c84-4409200e315d",
+        "timestamp": 1786693605330
+      },
+      {
+        "executionId": "d14754a2-8220-4839-a1f0-980a642c035f",
+        "chatSessionId": "sess_187d63e8-8938-450f-9c84-4409200e315d",
+        "timestamp": 1786694969067
+      },
+      {
+        "executionId": "d14754a2-8220-4839-a1f0-980a642c035f",
+        "chatSessionId": "sess_187d63e8-8938-450f-9c84-4409200e315d",
+        "timestamp": 1786694991914
+      }
+    ],
+    "9. Checkpoint — Pastikan semua test timer dan task management lulus": [
+      {
+        "executionId": "d14754a2-8220-4839-a1f0-980a642c035f",
+        "chatSessionId": "sess_187d63e8-8938-450f-9c84-4409200e315d",
+        "timestamp": 1786693605378
+      },
+      {
+        "executionId": "d14754a2-8220-4839-a1f0-980a642c035f",
+        "chatSessionId": "sess_187d63e8-8938-450f-9c84-4409200e315d",
+        "timestamp": 1786694997529
+      }
+    ],
+    "10.1 Implementasi `handleAddLink(name, url)` dan `renderLinks()`": [
+      {
+        "executionId": "d14754a2-8220-4839-a1f0-980a642c035f",
+        "chatSessionId": "sess_187d63e8-8938-450f-9c84-4409200e315d",
+        "timestamp": 1786693605417
+      }
+    ],
+    "10.2 Implementasi `deleteLink(id)`": [
+      {
+        "executionId": "d14754a2-8220-4839-a1f0-980a642c035f",
+        "chatSessionId": "sess_187d63e8-8938-450f-9c84-4409200e315d",
+        "timestamp": 1786693605461
+      }
+    ],
+    "11. Implementasi `showMessage(message, type)` dan sistem toast": [
+      {
+        "executionId": "d14754a2-8220-4839-a1f0-980a642c035f",
+        "chatSessionId": "sess_187d63e8-8938-450f-9c84-4409200e315d",
+        "timestamp": 1786693605527
+      }
+    ],
+    "12. Wiring keseluruhan — integrasi `initApp()`": [
+      {
+        "executionId": "d14754a2-8220-4839-a1f0-980a642c035f",
+        "chatSessionId": "sess_187d63e8-8938-450f-9c84-4409200e315d",
+        "timestamp": 1786693605597
+      }
+    ],
+    "13. Final Checkpoint — Verifikasi menyeluruh": [
+      {
+        "executionId": "d14754a2-8220-4839-a1f0-980a642c035f",
+        "chatSessionId": "sess_187d63e8-8938-450f-9c84-4409200e315d",
+        "timestamp": 1786693605664
+      }
+    ],
+    "2. Implementasi fungsi-fungsi utilitas murni (pure functions)": [
+      {
+        "executionId": "d14754a2-8220-4839-a1f0-980a642c035f",
+        "chatSessionId": "sess_187d63e8-8938-450f-9c84-4409200e315d",
+        "timestamp": 1786694602285
+      }
+    ],
+    "4. Implementasi Greeting Dashboard dan Clock": [
+      {
+        "executionId": "d14754a2-8220-4839-a1f0-980a642c035f",
+        "chatSessionId": "sess_187d63e8-8938-450f-9c84-4409200e315d",
+        "timestamp": 1786694742665
+      }
+    ],
+    "5. Implementasi UserSettings (Custom Name — Challenge B)": [
+      {
+        "executionId": "d14754a2-8220-4839-a1f0-980a642c035f",
+        "chatSessionId": "sess_187d63e8-8938-450f-9c84-4409200e315d",
+        "timestamp": 1786694953447
+      }
+    ],
+    "6. Implementasi ThemeController (Light/Dark Mode — Challenge A)": [
+      {
+        "executionId": "d14754a2-8220-4839-a1f0-980a642c035f",
+        "chatSessionId": "sess_187d63e8-8938-450f-9c84-4409200e315d",
+        "timestamp": 1786694954577
+      }
+    ],
+    "7. Implementasi Focus Timer (Pomodoro)": [
+      {
+        "executionId": "d14754a2-8220-4839-a1f0-980a642c035f",
+        "chatSessionId": "sess_187d63e8-8938-450f-9c84-4409200e315d",
+        "timestamp": 1786694955325
+      }
+    ],
+    "8. Implementasi To-Do List": [
+      {
+        "executionId": "d14754a2-8220-4839-a1f0-980a642c035f",
+        "chatSessionId": "sess_187d63e8-8938-450f-9c84-4409200e315d",
+        "timestamp": 1786694992016
+      }
+    ]
+  }
+}
